@@ -22,7 +22,7 @@ This guide assumes you are using a genuine copy with Sony's DRM over it, and not
 5. Exit to ux0:/, press Triangle, and create a new folder with the name of your choosing. Open that folder
 6. Press Triangle and choose Paste to decrypt the PSARC to the new folder.
 7. Open a connection from your computer over FTP or USB, and then copy the decrypted file to your ~/.firestar/ folder on your PC.
-8. On your Vita, open ux0:/patch/ and repeat steps 3 to 7.
+8. On your Vita, open ux0:/patch/ and repeat steps 3 to 7 to decrypt the game updates.
 
 
 ## HD Fury DLC
