@@ -6,7 +6,7 @@
 3. Open config.txt and add the following to the end (replacing ur0: with ux0: if you keep your tai plugins on the memory card):  
     ```
     *KERNEL
-    ur0:/tai/repatch_ez.skprx
+    ur0:/tai/repatch_ex.skprx
     ```
 4. Save the file, then reboot your Playstation Vita or Playstation TV.
 5. Open VitaShell again and go to ux0:
