@@ -15,14 +15,15 @@ This guide assumes you are using a genuine copy with Sony's DRM over it, and not
         - Japan, Physical: **VCJS10002**
         - South Korea, Digital: **PCSD00005**
         - Asia, Physical: **VCAS32009**
-3. Open the encrypted PFS and dump the contents
+3. Open the encrypted PFS
     - **Digital**: Go to ux0:/app/, look for your Title ID and then press the Triangle button. Select "Open Decrypted" to continue.
-    - **Physical**: TODO - someone with a physical vita cartridge please fill this out for me :)
+    - **Physical**: With the game cartridge inserted, go to gro0:/app/, look for your Title ID and then press the Triangle button. Select "Open Decrypted" to continue.
 4. Open the "PSP2" folder, select data.psarc with the marker (Square button). Then press the triangle button, choose Copy.
 5. Exit to ux0:/, press Triangle, and create a new folder with the name of your choosing. Open that folder
 6. Press Triangle and choose Paste to decrypt the PSARC to the new folder.
 7. Open a connection from your computer over FTP or USB, and then copy the decrypted file to your ~/.firestar/ folder on your PC.
 8. On your Vita, open ux0:/patch/ and repeat steps 3 to 7 to decrypt the game updates.
+    - Also double-check grw0:/ for cartridges if the partition exists.
 
 
 ## HD Fury DLC
