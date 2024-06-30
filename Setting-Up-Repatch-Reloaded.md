@@ -1,4 +1,4 @@
-**These instructions are only for PSVita and PSTV users. Vita3K users should read [todo] instead.**  
+**These instructions are only for PSVita and PSTV users. Vita3K users should read [Installing Mods to Decrypted Game Folder](Installing-Mods-to-Decrypted-Game-Folder) instead.**  
   
 1. Download the latest Repatch_ex kernel module from [Github](https://github.com/SonicMastr/rePatch-reLoaded/releases/).
 2. Using VitaShell, install the module into your main /tai/ folder
