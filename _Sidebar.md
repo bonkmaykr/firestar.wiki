@@ -7,7 +7,7 @@
     - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw)
 - Mod Creation
     - [Creating Mods (Dumping PSARCs & Creating FSTAR Packs)](Creating-Mods)
-    - Manually repacking a PSARC file without Firestar
+    - [Manually repacking a PSARC file without Firestar](Manually-Repacking-a-PSARC)
     - Editing texture files in Photoshop CS5
     - Creating ATRAC9 music files
     - Creating custom GUIs
