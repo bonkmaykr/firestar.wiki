@@ -1,14 +1,2 @@
 # Welcome to the Firestar Manual!
-- Preparations
-    - [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
-    - Setting up Repatch Reloaded (real Vita only)
-    - Installing mods to decrypted game folder (Vita3K)
-- Using Firestar
-    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw)
-- Mod Creation
-    - How to dump WipEout PSARC files for modification
-    - How to create a .FSTAR mod file
-    - Manually recreating the PSARC file without Firestar
-    - Editing texture files in Photoshop CS5
-    - Creating ATRAC9 music files
-    - Creating custom GUIs
+Use the sidebar on the right hand side to navigate.
