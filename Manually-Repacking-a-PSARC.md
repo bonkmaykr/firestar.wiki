@@ -18,7 +18,7 @@ We need to create a list of files that psp2psarc will import when we rebuild the
     - This could potentially be `\n$` if you are on a non-Windows system.
 
 ## Part 2 Using the Whitelist to Regenerate the PSARC
-1. Add your modded files to the extracted data/ folder
+1. Add your modded files to the extracted data/ folder, which you created earlier using the "[Creating Mods (Dumping PSARCs & Creating FSTAR Packs)](Creating-Mods)" page.
 2. Within the list, manually append paths to any additional files you have added to the data/ folder.
 3. Repack the assets:  
     ```
