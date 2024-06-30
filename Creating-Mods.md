@@ -40,6 +40,9 @@ Now write in your mod's metadata in JSON format. For example:
 
 ![](https://files.worlio.com/users/bonkmaykr/http/git/embed/2024-06-30_14-42.png)  
   
+If you need to know what your `loaderversion` is, you can find it in the console output when you start Firestar:  
+![](https://files.worlio.com/users/bonkmaykr/http/git/embed/2024-06-30_15-25.png)  
+  
 Ah, but what is that "delete.txt" file? That's the delete list, and as the name suggests, Firestar will use this file to delete the files in the final PSARC that conflict with your mod if it is being installed.  
 ```
 audio/music/01/music_stereo.fft
