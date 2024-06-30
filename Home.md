@@ -1,3 +1,4 @@
+# Welcome to the Firestar Manual!
 - Preparations
     - [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
     - Setting up Repatch Reloaded (real Vita only)
