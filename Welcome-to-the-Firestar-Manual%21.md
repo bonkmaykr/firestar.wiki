@@ -1,3 +1,11 @@
-Table of Contents
-- Preparation
+- Preparations
     - [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
+    - Setting up Repatch Reloaded (real Vita only)
+    - Installing mods to decrypted game folder (Vita3K)
+- Mod Creation
+    - How to dump WipEout PSARC files for modification
+    - How to create a .FSTAR mod file
+    - Manually recreating the PSARC file without Firestar
+    - Editing texture files in Photoshop CS5
+    - Creating ATRAC9 music files
+    - Creating custom GUIs
