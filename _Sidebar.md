@@ -5,7 +5,7 @@
 ](Setting-Up-Repatch-Reloaded)
     - [Installing mods to decrypted game folder (Vita3K)](Installing-Mods-to-Decrypted-Game-Folder)
 - Using Firestar
-    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw)
+    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw) (OUTDATED)
 - Mod Creation
     - [Creating Mods (Dumping PSARCs & Creating FSTAR Packs)](Creating-Mods)
     - [Manually repacking a PSARC file without Firestar](Manually-Repacking-a-PSARC)
