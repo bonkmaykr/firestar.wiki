@@ -26,6 +26,7 @@ This guide assumes you are using a genuine copy with Sony's DRM over it, that yo
     - Also double-check grw0:/ for cartridges if the partition exists.
 
 ## HD Fury DLC
+***WIP***
 1. Download pkg_dec: Windows | [Linux](https://files.worlio.com/users/bonkmaykr/http/firestar/pkg_dec)
 2. Open an FTP connection to VitaShell and copy over all of the licenses in ux0:/nonpdrm/license/addcont/(your Title ID)
 3. Download the DLC PKGs appropriate for your region [here](https://nopaystation.com/search?query=wipeout&platform=psv&category=dlc&limit=10&orderBy=completionDate&sort=DESC&missing=Show).  
