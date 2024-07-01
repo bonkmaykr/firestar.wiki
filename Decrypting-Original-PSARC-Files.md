@@ -1,6 +1,3 @@
-# Vita3K Emulator
-Look for the files in /app/, /patch/ and /addcont/. That's it.
-
 # PSVita / PSTV
 This guide assumes you are using a genuine copy with Sony's DRM over it, that you already have the NoNpDrm kernel module installed, and that you have launched the game with it at least once to auto-generate fake licenses. If you have not set up NoNpDrm yet for whatever reason, now would be a good time to go do that.
 
@@ -43,3 +40,6 @@ You need to look for DLC1W2048PACKAGE (WipEout HD Add-On Pack) and DLC2W2048PACK
     psvpfsparser.exe -i addcont/PCSA00015/DLC2W2048PACKAGE -o ./ -z KO5ifR1dQ+eHBlgi6TI0Bdnv4uNsFG5kYGIR4Ojs7ejuis9/3fydBRm3eCJX7biz/vVTm/2jMT64AQCCYhVy -f cma.henkaku.xyz
     ```
 6. Copy the decrypted PSARCs to your ~/.firestar/ folder.
+
+# Vita3K Emulator
+See the PSVita guide for dumping the HD Fury DLC above. The same steps should apply.
