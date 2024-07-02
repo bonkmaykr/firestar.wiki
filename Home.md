@@ -5,7 +5,7 @@ Use the sidebar on the right hand side to navigate.
 If this is your first time, go ahead and read [How to Use Firestar](How-to-Use-Firestar).
 
 ## Where do I download mods?
-There's no #1 place for Firestar mods as of now, but we can give you a few sample mods to test out if you are interested in seeing the program in action:  
+There's no Number 1 place for Firestar mods as of now, but we can give you a few sample mods to test out if you are interested in seeing the program in action:  
 - [Pepsi Mod](https://files.worlio.com/users/bonkmaykr/http/reddit/pepsi_agility.fstar): Gives the FEISAR Agility ship a Pepsi makeover.
 - [Continue?](https://files.worlio.com/users/bonkmaykr/patches/2048/continue.fstar): Allows you to exit the pause menu without taking your thumb off the throttle. By ThatOneBonk
 - XP Rebalance: As the name suggests. **This mod is on hiatus for a bit while I make a version that's safe for online use.**
