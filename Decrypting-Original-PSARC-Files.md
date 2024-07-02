@@ -1,5 +1,5 @@
 # PSVita / PSTV
-This guide assumes you are using a genuine copy with Sony's DRM over it, that you already have the NoNpDrm kernel module installed, and that you have launched the game with it at least once to auto-generate fake licenses. Most hacked Vitas already have this configured/ If your Vita does not have the NoNpDrm plugin, make sure to install it.
+This guide assumes you are using a genuine copy with Sony's DRM over it, that you already have the NoNpDrm kernel module installed, and that you have launched the game with it at least once to auto-generate fake licenses. Most hacked Vitas already have this configured. If your Vita does not have the NoNpDrm plugin, make sure to install it first.
 
 ## Game & Updates
 1. Open VitaShell on your PSVita
