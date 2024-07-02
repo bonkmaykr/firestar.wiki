@@ -1,11 +1,12 @@
 [Home](Home)
+- Beginner's Guide
+    - [How to Use Firestar](How-to-Use-Firestar)
+    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw) (OUTDATED)
 - Preparations
     - [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
     - [Setting up Repatch Reloaded (real Vita only)
 ](Setting-Up-Repatch-Reloaded)
     - [Installing mods to decrypted game folder (Vita3K)](Installing-Mods-to-Decrypted-Game-Folder)
-- Using Firestar
-    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw) (OUTDATED)
 - Mod Creation
     - [Creating Mods (Dumping PSARCs & Creating FSTAR Packs)](Creating-Mods)
     - [Manually repacking a PSARC file without Firestar](Manually-Repacking-a-PSARC)
