@@ -17,7 +17,6 @@ The latest version of Firestar will always be available from [Releases](https://
 - Linux: you may install one of the package files using your package manager and it will automatically add Firestar to your /usr/bin and to your desktop's Start menu.
 - Mac: There is no installer for Mac at this time, but you can use the portable ZIP version.  
 *The ZIP version works on all platforms and does not need installing like the others.*  
-![](https://files.worlio.com/users/bonkmaykr/http/git/embed/2024-07-02_15-12.png)  
   
 During the initial setup, Firestar will ask you where you want to export your mods to. This can be any folder as long as you have write permissions to it.  
 Make sure to write the full path. Something like "C:/Users/(your name)/Desktop/WipEout/" or "/home/(your name)/Desktop/WipEout/" will work fine.  
