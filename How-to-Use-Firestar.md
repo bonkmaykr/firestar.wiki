@@ -12,9 +12,11 @@ If you don't, complete the [Vita Hacks Guide](https://vita.hacks.guide/), then c
     - If you do not have Repatch Reloaded, follow the installation guide for it [here](Setting-Up-Repatch-Reloaded).
 
 # Installing Firestar
-Download the latest Portable ZIP from [Releases](https://git.worlio.com/bonkmaykr/firestar/releases), and extract it, then run the JAR file inside.  
-  
-Alternatively, if you are on Linux, you may install one of the package files using your package manager and it will automatically add Firestar to your /usr/bin and to your desktop's Start menu.  
+The latest version of Firestar will always be available from [Releases](https://git.worlio.com/bonkmaykr/firestar/releases).  
+- Windows: Use the .EXE installer.
+- Linux: you may install one of the package files using your package manager and it will automatically add Firestar to your /usr/bin and to your desktop's Start menu.
+- Mac: There is no installer for Mac at this time, but you can use the portable ZIP version.  
+*The ZIP version works on all platforms and does not need installing like the others.*  
 ![](https://files.worlio.com/users/bonkmaykr/http/git/embed/2024-07-02_15-12.png)  
   
 During the initial setup, Firestar will ask you where you want to export your mods to. This can be any folder as long as you have write permissions to it.  
