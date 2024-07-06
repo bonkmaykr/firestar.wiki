@@ -25,7 +25,7 @@ This guide assumes you are using a genuine copy with Sony's DRM over it, that yo
 ## HD Fury DLC
 1. Download [pkg2zip](https://github.com/mmozeiko/pkg2zip/releases/) and [psvpfsparser](https://github.com/motoharu-gosuto/psvpfstools/releases)
 2. Open an FTP connection to VitaShell and copy over all of the licenses in ux0:/nonpdrm/license/addcont/(your Title ID)
-    - If you want, you can also use a pirated zRIF from the NoPayStation link in step 3.
+    - If you want, you can use a pirated zRIF from the NoPayStation link in step 3 instead.
 3. Download the DLC PKGs appropriate for your region [here](https://nopaystation.com/search?query=wipeout&platform=psv&category=dlc&limit=10&orderBy=completionDate&sort=DESC&missing=Show).  
 You need to look for DLC1W2048PACKAGE (WipEout HD Add-On Pack) and DLC2W2048PACKAGE (WipEout HD Fury Add-On Pack).
     - Dumps from a Vita with the DLC already installed have been "tainted" and likely won't work, which is why we are using NPS.  
