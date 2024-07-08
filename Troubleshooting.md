@@ -20,6 +20,9 @@ If you just installed Repatch, your Vita may need to be rebooted.
 Ensure that the export destination you typed out has a slash at the end.  
 This quirk will be fixed in Release 1.3.
 
+### Linux: Firestar is stuck on "extracting data.psarc..."
+WINE probably opened a dialog in the background asking you to install the Mono runtime, dismiss it and everything should continue as normal.
+
 ### "CRITICAL FAILURE" at the very end of the Deploy process
 Make sure you have write permissions on the folder you export your mods to.  
 If it is on an external drive, make sure it is mounted and it is not read-only.
