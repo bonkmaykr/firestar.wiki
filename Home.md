@@ -13,5 +13,5 @@ There's no Number 1 place for Firestar mods as of now, but we can give you a few
 - [HD Skin](https://files.worlio.com/users/bonkmaykr/patches/2048/hd_skin.fstar): Recolors the UI to look like WipEout HD. By ThatOneBonk 
 - [Custom Soundtrack](https://files.catbox.moe/pcvfxj.fstar): A custom playlist I put together. This music is copyrighted, don't play it on stream
 
-## I have a problem
+## I've encountered a problem!
 Read the [Troubleshooting FAQ](Troubleshooting). If this does not resolve your issue, you may contact me via email.
