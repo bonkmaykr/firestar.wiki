@@ -13,7 +13,7 @@ Use the Repatch Reloaded plugin to load your mods. Please see: [Setting up Repat
 Oh, and make sure to backup your save file and then reinstall your game, since you did just completely cook the PFS partition this is the only way to fix it. Be more careful next time! ;)
 
 ### The game loads correctly but my mods don't work
-Make sure your mods were not disabled in Firestar when you deployed them, and that your Repatch_ex kernel plugin is loaded.  
+Make sure your mods were not disabled in Firestar when you deployed them, your Repatch_ex kernel plugin is loaded, and that the path to the file is correct.  
 If you just installed Repatch, your Vita may need to be rebooted.
 
 ### I can't find the exported PSARC file / The exported PSARC file has a strange name
