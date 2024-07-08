@@ -7,7 +7,7 @@ This error message means that your original PSARCs were not dumped correctly. If
 Make sure you decrypted your game before giving it to Firestar. Please see: [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
 
 ### "The file is corrupted" when trying to launch WipEout
-You aren't supposed to replace the original files, this will only work on the Vita3K emulator. PSVita games are encrypted and writing over them directly will corrupt them.
+You aren't supposed to replace the original files, that method will only work on the Vita3K emulator. PSVita games are encrypted and writing over them directly will corrupt them.  
 Use the Repatch Reloaded plugin to load your mods. Please see: [Setting up Repatch Reloaded](Setting-Up-Repatch-Reloaded) and then [How to Use Firestar](How-to-Use-Firestar)
 
 ### I can't find the exported PSARC file / The exported PSARC file has a strange name
