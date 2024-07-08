@@ -8,7 +8,9 @@ Make sure you decrypted your game before giving it to Firestar. Please see: [Dec
 
 ### "The file is corrupted" when trying to launch WipEout
 You aren't supposed to replace the original files, that method will only work on the Vita3K emulator. PSVita games are encrypted and writing over them directly will corrupt them.  
-Use the Repatch Reloaded plugin to load your mods. Please see: [Setting up Repatch Reloaded](Setting-Up-Repatch-Reloaded) and then [How to Use Firestar](How-to-Use-Firestar)
+Use the Repatch Reloaded plugin to load your mods. Please see: [Setting up Repatch Reloaded](Setting-Up-Repatch-Reloaded) and then [How to Use Firestar](How-to-Use-Firestar)  
+  
+Oh, and make sure to backup your save file and then reinstall your game, since you did just completely cook the PFS partition this is the only way to fix your game. Be more careful next time! ;)
 
 ### The game loads correctly but my mods don't work
 Make sure your mods were not disabled in Firestar when you deployed them, and that your Repatch_ex kernel plugin is loaded.  
