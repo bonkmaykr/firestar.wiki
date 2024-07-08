@@ -12,3 +12,6 @@ There's no Number 1 place for Firestar mods as of now, but we can give you a few
 - [Continue?](https://files.worlio.com/users/bonkmaykr/patches/2048/continue.fstar): Allows you to exit the pause menu without taking your thumb off the throttle. By ThatOneBonk
 - [HD Skin](https://files.worlio.com/users/bonkmaykr/patches/2048/hd_skin.fstar): Recolors the UI to look like WipEout HD. By ThatOneBonk 
 - [Custom Soundtrack](https://files.catbox.moe/pcvfxj.fstar): A custom playlist I put together. This music is copyrighted, don't play it on stream
+
+## I have a problem
+Read the [Troubleshooting FAQ](Troubleshooting). If this does not resolve your issue, you may contact me via email.
