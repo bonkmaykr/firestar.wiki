@@ -1,7 +1,6 @@
 [Home](Home)
 - Beginner's Guide
     - [How to Use Firestar](How-to-Use-Firestar)
-    - [YouTube Video Tutorial](https://www.youtube.com/watch?v=Bi9fpqR2Ulw) (OUTDATED)
     - [Troubleshooting FAQ](Troubleshooting)
 - Preparations
     - [Decrypting Original PSARC files](Decrypting-Original-PSARC-Files)
