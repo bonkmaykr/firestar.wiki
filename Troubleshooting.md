@@ -28,3 +28,6 @@ If it is on an external drive, make sure it is mounted and it is not read-only.
 
 ### "The BROWSE action is not supported on the current platform" when using the Help menu
 This is an issue with your Java Runtime and has nothing to do with Firestar. Try upgrading to a newer Java version.
+
+### My source PSARC is missing from ~/.firestar/ after using the auto-downloader
+Make sure you have the [Visual C++ 2012 libraries](http://www.microsoft.com/en-au/download/confirmation.aspx?id=30679) installed.
