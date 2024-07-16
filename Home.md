@@ -1,4 +1,4 @@
-# Welcome to the Firestar Manual!
+# Welcome to the Firestar 1.2 Manual!
 Use the sidebar on the right hand side to navigate.  
   
 ## For New Users
