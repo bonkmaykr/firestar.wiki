@@ -1,3 +1,4 @@
+**This is a 1.3+ feature.**  
 FScript is Firestar's processing script that handles dynamic file changes and updates without replacing files or breaking compatibility.
 
 **A couple notes:**
