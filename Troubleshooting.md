@@ -39,3 +39,6 @@ For Firestar version 1.2 and older, where protections against this sort of thing
 
 ### My mods keep moving themselves around in the priority list!
 This is a bug in Firestar 1.2 and older, which is caused by bad alphanumerical sorting of the index file when the size of the list exceeds 10 mods. We didn't notice the issue until 1.3 because at the time there simply weren't that many WipEout mods in existence. Upgrade to 1.3 to solve this problem.
+
+### Linux: Fonts look ugly
+This is a conflict with some X11 window managers due to the Java framework we use for UI rendering. We don't know what causes it. If you find out what the issue is, please post it here: #10
