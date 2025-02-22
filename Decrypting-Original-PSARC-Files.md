@@ -42,4 +42,4 @@ You need to look for DLC1W2048PACKAGE (WipEout HD Add-On Pack) and DLC2W2048PACK
 6. Copy the decrypted PSARCs to your ~/.firestar/ folder.
 
 # Vita3K Emulator
-See the PSVita guide for dumping the HD Fury DLC above. The same steps should apply.
+Once the game is installed to your virtual memory card, Vita3k doesn't encrypt it with a PFS. You can just copy the files and they should work with Firestar without any additional steps.
