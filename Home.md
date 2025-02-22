@@ -1,4 +1,4 @@
-# Welcome to the Firestar 1.2 Manual!
+# Welcome to the Firestar 1.3 Manual!
 Use the sidebar on the right hand side to navigate.  
   
 ## For New Users
@@ -15,8 +15,3 @@ There's no Number 1 place for Firestar mods as of now, but we can give you a few
 
 ## I've encountered a problem!
 Read the [Troubleshooting FAQ](Troubleshooting). If this does not resolve your issue, you may contact me via email.
-
-## For Firestar 1.3
-You can try a preview of Firestar's next update by compiling the latest source code yourself. We've done a lot of work to try and make the setup experience as smooth as possible and add QoL features to make Firestar a useful tool for more players.  
-  
-We have not written a manual for this new version yet, and we will get around to it when it releases.
